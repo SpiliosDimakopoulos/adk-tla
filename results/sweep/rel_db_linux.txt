@@ -1,0 +1,10 @@
+1021 cases, 14 with a finding, 323s
+none_before_hitl   counts_differ_without_fault  none      x2   at [0] e.g. {"b": 2, "ask": 1, "c": 1}
+progress           final_differs                ack_lost  x2   at [2, 4] e.g. ["c(b(a(go)))", "c(None)"]
+progress           final_differs                crash     x2   at [3, 5] e.g. ["c(b(a(go)))", "c(None)"]
+progress           final_differs                fail      x2   at [3, 5] e.g. ["c(b(a(go)))", "c(None)"]
+progress           node_never_finished          ack_lost  x2   at [2, 4] e.g. ["b"]
+state_then_output  final_differs                ack_lost  x2   at [2, 4] e.g. ["c(b(a(go)))", "c(None)"]
+state_then_output  final_differs                crash     x2   at [3, 5] e.g. ["c(b(a(go)))", "c(None)"]
+state_then_output  final_differs                fail      x2   at [3, 5] e.g. ["c(b(a(go)))", "c(None)"]
+state_then_output  node_never_finished          ack_lost  x2   at [2, 4] e.g. ["b"]

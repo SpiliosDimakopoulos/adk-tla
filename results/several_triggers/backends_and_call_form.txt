@@ -1,0 +1,98 @@
+== 2.17.1 db inv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 db inv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 db noinv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 db noinv resumable=0 plain,ask_a
+     use got plain
+     use got {'answer': 'yes to ask_a'}
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used {'answer': 'yes to ask_a'}
+== 2.17.1 db noinv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 sqlite inv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 sqlite inv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 sqlite noinv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== 2.17.1 sqlite noinv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 db inv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 db inv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 db noinv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 db noinv resumable=0 plain,ask_a
+     use got plain
+     use got {'answer': 'yes to ask_a'}
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used {'answer': 'yes to ask_a'}
+== b970fc970 db noinv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 sqlite inv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 sqlite inv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 sqlite noinv resumable=0 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain
+== b970fc970 sqlite noinv resumable=1 ask_a,plain
+     use got plain
+     use got plain
+     wf@1/use@1 -> used plain
+     wf@1/use@1 -> used plain
+     wf@1/use@2 -> used plain

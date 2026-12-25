@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.db
+.hypothesis/
+out/
+_unlisted/
+states/
+tools/tla2tools.jar
+results/fuzz/*.[0-9].*
+results/fuzz/known_bugs.err

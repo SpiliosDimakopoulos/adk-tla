@@ -1,0 +1,435 @@
+== 2.17.1 cancel
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+  run cancelled by its caller
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== 2.17.1 custom_agent
+ [full]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: two: first half
+ [early, then resume]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: two: first half
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+== 2.17.1 function
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== 2.17.1 llm_agent
+ [full]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+ [early, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+ [run, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+== 2.17.1 rerun_true
+ [full]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: True
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: True
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: True
+  ran: confirm(None)
+  run ended without an error
+== 2.17.1 sequential
+ [full]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: s1
+ [early, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+== main-b970fc970 cancel
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+  run cancelled by its caller
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== main-b970fc970 custom_agent
+ [full]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: two: first half
+ [early, then resume]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: two: first half
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+== main-b970fc970 function
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== main-b970fc970 llm_agent
+ [full]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+ [early, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+ [run, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+== main-b970fc970 rerun_true
+ [full]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: True
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: True
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: True
+  ran: confirm(None)
+  run ended without an error
+== main-b970fc970 sequential
+ [full]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: s1
+ [early, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+== pr7771-91e2385c8 cancel
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+  run cancelled by its caller
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== pr7771-91e2385c8 custom_agent
+ [full]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: two: first half
+ [early, then resume]
+  rerun_on_resume: False
+  ran: two: first half
+  ran: two: second half
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: two: first half
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+== pr7771-91e2385c8 function
+ [full]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: default
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: default
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: default
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: default
+  ran: confirm(None)
+  run ended without an error
+== pr7771-91e2385c8 llm_agent
+ [full]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+ [early, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+ [run, then resume]
+  rerun_on_resume: False
+  ran: model, tool answered: False
+  ran: tool
+  ran: model, tool answered: True
+  ran: confirm('answer')
+  run ended without an error
+== pr7771-91e2385c8 rerun_true
+ [full]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [early]
+  rerun_on_resume: True
+  ran: charge
+ [early, then resume]
+  rerun_on_resume: True
+  ran: charge
+  ran: charge finished
+  ran: confirm('receipt')
+  run ended without an error
+ [run]
+  rerun_on_resume: True
+  ran: charge
+ [run, then resume]
+  rerun_on_resume: True
+  ran: confirm(None)
+  run ended without an error
+== pr7771-91e2385c8 sequential
+ [full]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+  ran: confirm(None)
+  run ended without an error
+ [early]
+  rerun_on_resume: False
+  ran: s1
+ [early, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error
+ [run]
+  rerun_on_resume: False
+  ran: s1
+  ran: s2
+ [run, then resume]
+  rerun_on_resume: False
+  ran: confirm(None)
+  run ended without an error

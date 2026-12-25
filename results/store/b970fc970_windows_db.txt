@@ -1,0 +1,12 @@
+db: 29 faults, 0 findings, slowest (5.9, 'before', 23, 'close')
+    20 before | not stored | OperationalError | ok
+     9 before | stored | None | -
+db: 29 faults, 0 findings, slowest (7.4, 'after', 22, 'execute')
+    19 after | not stored | OperationalError | ok
+     9 after | stored | None | -
+     1 after | stored | OperationalError | StaleSessionError
+db: 29 faults, 0 findings, slowest (7.5, 'cancel', 9, 'fetchall')
+    28 cancel | not stored | CancelledError | ok
+     1 cancel | stored | CancelledError | StaleSessionError
+db: equal timestamps: reloaded in another order 27 of 60; stale writer accepted 20 of 20
+db: ADK's own timestamps, 60 appends: 0 ties, 0 neighbours reloaded in the wrong order

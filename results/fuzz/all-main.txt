@@ -1,0 +1,34 @@
+HIT seed 200592 ('UNLABELLED', 'ran_again_without_fault', 'clean') [] [["ran_again_without_fault", {"n18": [1, 3]}]]
+HIT seed 200705 ('UNLABELLED', 'state_differs', 'cut') [{"at": ["wf@1/n2@1", "state", 0], "how": "crash"}, {"at": ["wf@1/z@1", "output", 0], "how": "ack_lost"}] [["state_differs", {"n2": ["set", null]}]]
+HIT seed 200804 ('UNLABELLED', 'ran_again_without_fault', 'clean') [] [["ran_again_without_fault", {"n1": [1, 3]}]]
+HIT seed 200892 ('UNLABELLED', 'ran_again_without_fault', 'clean') [] [["ran_again_without_fault", {"n7": [1, 2]}]]
+HIT seed 200947 ('UNLABELLED', 'ran_again_without_fault', 'clean') [] [["ran_again_without_fault", {"n1": [1, 2]}]]
+HIT seed 200969 ('UNLABELLED', 'ran_again_without_fault', 'clean') [] [["ran_again_without_fault", {"n2": [1, 2]}]]
+5911 cases, 1000 graphs, 791 with a finding, slowest 3.3 s
+    58 | 7666 | ran_again_without_fault | clean
+    12 | 7666+skipped | node_never_finished+outputs_differ | cut
+     3 | 7666+skipped | node_never_finished+outputs_differ+state_differs | cut
+     5 | 7666+skipped | outputs_differ | cut
+     6 | 7666+skipped | outputs_differ+state_differs | cut
+     4 | 7666+skipped+triggers | node_never_finished+outputs_differ+state_differs | cut
+     1 | 7666+skipped+triggers | outputs_differ+state_differs | cut
+     6 | 7666+triggers | node_never_finished+outputs_differ+ran_again_without_fault+state_differs | clean
+    48 | 7666+triggers | ran_again_without_fault | clean
+     5 | UNLABELLED | ran_again_without_fault | clean
+     1 | UNLABELLED | state_differs | cut
+    18 | skipped | node_never_finished | cut
+   207 | skipped | node_never_finished+outputs_differ | cut
+    49 | skipped | node_never_finished+outputs_differ+state_differs | cut
+     1 | skipped | node_never_finished+state_differs | cut
+   176 | skipped | outputs_differ | cut
+    16 | skipped | outputs_differ+state_differs | cut
+     1 | skipped+triggers | node_never_finished | cut
+     7 | skipped+triggers | node_never_finished+outputs_differ | cut
+    76 | skipped+triggers | node_never_finished+outputs_differ+state_differs | cut
+     1 | skipped+triggers | node_never_finished+state_differs | cut
+     9 | skipped+triggers | outputs_differ | cut
+    51 | skipped+triggers | outputs_differ+state_differs | cut
+     1 | triggers | node_never_finished+outputs_differ+ran_again_without_fault+state_differs | clean
+    24 | triggers | node_never_finished+outputs_differ+state_differs | clean
+     1 | triggers | node_never_finished+outputs_differ+state_differs | cut
+     4 | triggers | ran_again_without_fault | clean

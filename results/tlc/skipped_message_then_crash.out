@@ -1,0 +1,105 @@
+Picked up _JAVA_OPTIONS: -Xmx512M
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Running breadth-first search Model-Checking with fp 94 and seed 3245180858998446758 with 1 worker on 16 cores with 455MB heap and 64MB offheap memory [pid: 28464] (Windows 11 10.0 amd64, Oracle Corporation 22 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file .\spec\MC.tla
+Parsing file .\spec\AdkReplay.tla
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module AdkReplay
+Semantic processing of module MC
+Linting of module AdkReplay
+Linting of module MC
+Starting... (2026-12-23 04:42:30)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-23 04:42:32.
+Error: Invariant InputIsTheResult is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"run">>
+/\ store = <<>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<>>
+
+State 2: <Message(1) line 107, col 3 to line 110, col 84 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"mid">>
+/\ store = <<[what |-> "message", run |-> <<"branch", 1>>, input |-> <<>>]>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<>>
+
+State 3: <CrashAndResume line 182, col 3 to line 185, col 23 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"replay">>
+/\ store = <<[what |-> "message", run |-> <<"branch", 1>>, input |-> <<>>]>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {}
+/\ buf = <<>>
+/\ crashes = 1
+/\ started = 0
+/\ order = <<>>
+
+State 4: <Replay(1) line 132, col 3 to line 143, col 71 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done">>
+/\ store = <<[what |-> "message", run |-> <<"branch", 1>>, input |-> <<>>]>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>}
+/\ buf = <<[input |-> <<"None", 0>>, source |-> 1]>>
+/\ crashes = 1
+/\ started = 0
+/\ order = <<>>
+
+State 5: <StartUse line 149, col 3 to line 155, col 76 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<[run |-> <<"use", 1>>, trigger |-> [input |-> <<"None", 0>>, source |-> 1]]>>
+/\ br = <<"done">>
+/\ store = <<[what |-> "message", run |-> <<"branch", 1>>, input |-> <<>>]>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>}
+/\ buf = <<>>
+/\ crashes = 1
+/\ started = 1
+/\ order = <<>>
+
+State 6: <FinishUse line 160, col 3 to line 167, col 75 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done">>
+/\ store = << [what |-> "message", run |-> <<"branch", 1>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"None", 0>>, source |-> 1] ] >>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"use", 1>>}
+/\ buf = <<>>
+/\ crashes = 1
+/\ started = 1
+/\ order = <<>>
+
+19 states generated, 18 distinct states found, 4 states left on queue.
+The depth of the complete state graph search is 6.
+Finished in 04s at (2026-12-23 04:42:32)
+tlc exit code: 12

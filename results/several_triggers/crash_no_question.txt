@@ -1,0 +1,136 @@
+== rel branches=plain,slow_silent dies in use2
+  run
+     plain runs
+     slow_silent runs
+     use got plain
+     use got None
+  resume
+     use got None
+== rel branches=slow_silent,plain dies in use2
+  run
+     slow_silent runs
+     plain runs
+     use got plain
+     use got None
+  resume
+     use got None
+== rel branches=plain,slow_plain dies in slow_plain
+  run
+     plain runs
+     slow_plain runs
+  resume
+     slow_plain runs
+     use got plain
+     use got slow_plain
+== rel branches=slow_plain,plain dies in slow_plain
+  run
+     slow_plain runs
+     plain runs
+     use got plain
+  resume
+     slow_plain runs
+     use got slow_plain
+== rel branches=plain,slow_plain dies in use2
+  run
+     plain runs
+     slow_plain runs
+     use got plain
+     use got slow_plain
+  resume
+     use got slow_plain
+== main branches=plain,slow_silent dies in use2
+  run
+     plain runs
+     slow_silent runs
+     use got plain
+     use got None
+  resume
+     use got None
+== main branches=slow_silent,plain dies in use2
+  run
+     slow_silent runs
+     plain runs
+     use got plain
+     use got None
+  resume
+     use got None
+== main branches=plain,slow_plain dies in slow_plain
+  run
+     plain runs
+     slow_plain runs
+     use got plain
+  resume
+     slow_plain runs
+     use got slow_plain
+== main branches=slow_plain,plain dies in slow_plain
+  run
+     slow_plain runs
+     plain runs
+     use got plain
+  resume
+     slow_plain runs
+     use got slow_plain
+== main branches=plain,slow_plain dies in use2
+  run
+     plain runs
+     slow_plain runs
+     use got plain
+     use got slow_plain
+  resume
+     use got slow_plain
+== rel branches=plain,slow_plain,slow_slow_silent dies in use3
+  run
+     plain runs
+     slow_plain runs
+     slow_slow_silent runs
+     use got plain
+     use got slow_plain
+     use got None
+  resume
+     use got slow_plain
+== rel branches=slow_slow_silent,slow_plain,plain dies in use3
+  run
+     slow_slow_silent runs
+     slow_plain runs
+     plain runs
+     use got plain
+     use got slow_plain
+     use got None
+  resume
+     use got slow_plain
+== main branches=plain,slow_plain,slow_slow_silent dies in use3
+  run
+     plain runs
+     slow_plain runs
+     slow_slow_silent runs
+     use got plain
+     use got slow_plain
+     use got None
+  resume
+     use got slow_plain
+== main branches=slow_slow_silent,slow_plain,plain dies in use3
+  run
+     slow_slow_silent runs
+     slow_plain runs
+     plain runs
+     use got plain
+     use got slow_plain
+     use got None
+  resume
+     use got slow_plain
+== rel branches=silent,slow_plain use takes 1 s, dies in use2
+  run
+     silent runs
+     slow_plain runs
+     use got None
+     use got slow_plain
+  resume
+     use got None
+== main branches=silent,slow_plain use takes 1 s, dies in use2
+  run
+     silent runs
+     slow_plain runs
+     use got None
+     use got slow_plain
+  resume
+     use got None

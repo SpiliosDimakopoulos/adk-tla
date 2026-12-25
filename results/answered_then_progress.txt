@@ -1,0 +1,165 @@
+## 2.17.1
+one question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error
+two question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error
+## main b970fc970
+one question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error
+two question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error
+## PR 7771 head 91e2385c8
+one question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+one question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error
+two question(s), dies: none
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: before
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: charge, answers {'q1': 10}
+  ran: confirm(receipt-1)
+  run ended without an error
+two question(s), dies: after
+ ask:
+  ran: charge, answers {}
+  run ended without an error
+ answer:
+  ran: charge, answers {'q1': 10}
+ resume:
+  ran: confirm(None)
+  run ended without an error

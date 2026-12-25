@@ -1,0 +1,60 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # The pinned release. An xfail test that starts to pass fails the job: ADK changed, the README must follow.
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      REPROS_REQUIRED: "1"
+      ADK_COMMIT: b970fc97097595c0849651cddedab5bc8738089a
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      # The sample is not in the pip package; the two old releases have the known bugs the fuzzer must catch.
+      - name: ADK's sample and the old releases
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/agent.py" "https://raw.githubusercontent.com/google/adk-python/$ADK_COMMIT/contributing/samples/workflows/retry/agent.py"
+          python -c "import os; print('ADK_SAMPLE_RETRY=' + os.path.join(os.environ['RUNNER_TEMP'], 'agent.py').replace(os.sep, '/'))" >> "$GITHUB_ENV"
+          for v in 2.13.0 2.14.0; do
+            python -m venv ../venv-$v
+            py=../venv-$v/bin/python; [ -x $py ] || py=../venv-$v/Scripts/python
+            $py -m pip install -q google-adk==$v sqlalchemy aiosqlite greenlet
+          done
+      - run: python -m pytest tests -q -rxX
+
+  tlc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: every cfg gives its recorded verdict
+        run: |
+          bash tools/tlc_all.sh "$RUNNER_TEMP/tlc"
+          diff results/tlc/verdicts.txt "$RUNNER_TEMP/tlc/verdicts.txt"

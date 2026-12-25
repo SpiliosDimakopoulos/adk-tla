@@ -1,0 +1,32 @@
+== 2.17.1, use returns None
+--- user: hi
+use got lookup result
+--- user: the answer
+use got the answer
+use got lookup result
+== 2.17.1, use returns value
+--- user: hi
+use got lookup result
+--- user: the answer
+use got lookup result
+== main b970fc970, use returns None
+--- user: hi
+use got lookup result
+--- user: the answer
+use got the answer
+use got lookup result
+== main b970fc970, use returns value
+--- user: hi
+use got lookup result
+--- user: the answer
+use got lookup result
+== PR 7771 91e2385c8, use returns None
+--- user: hi
+use got lookup result
+--- user: the answer
+use got lookup result
+== PR 7771 91e2385c8, use returns value
+--- user: hi
+use got lookup result
+--- user: the answer
+use got lookup result

@@ -1,0 +1,85 @@
+all-main 200024/0 skipped node_never_finished+outputs_differ ack_lost/ack_lost -> same
+all-main 200025/0 skipped node_never_finished+outputs_differ+state_differs ack_lost -> same
+all-main 200039/0 skipped+triggers outputs_differ+state_differs ack_lost/crash -> not replayed, needs a wrapper
+all-main 200100/0 7666+skipped outputs_differ+state_differs ack_lost -> same
+all-main 200111/0 7666+skipped node_never_finished+outputs_differ crash/ack_lost -> not replayed, needs a wrapper
+all-main 200111/1 7666+skipped outputs_differ crash -> same
+all-main 200155/0 skipped outputs_differ+state_differs crash -> no difference
+all-main 200159/0 7666+skipped node_never_finished+outputs_differ ack_lost -> same
+all-main 200171/0 triggers node_never_finished+outputs_differ+state_differs ack_lost -> same
+all-main 200188/0 7666+triggers node_never_finished+outputs_differ+ran_again_without_fault+state_differs clean -> same
+all-main 200195/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+all-main 200229/0 skipped node_never_finished ack_lost -> same
+all-main 200239/0 skipped node_never_finished+state_differs ack_lost -> same
+all-main 200305/0 triggers node_never_finished+outputs_differ+ran_again_without_fault+state_differs clean -> same
+all-main 200324/0 skipped+triggers node_never_finished+outputs_differ crash -> same
+all-main 200383/0 skipped+triggers node_never_finished ack_lost -> same
+all-main 200402/0 7666 ran_again_without_fault clean -> same
+all-main 200415/0 skipped+triggers node_never_finished+outputs_differ+state_differs ack_lost/crash -> same
+all-main 200418/0 7666+skipped outputs_differ+state_differs crash/crash -> not replayed, needs a wrapper
+all-main 200492/1 skipped node_never_finished ack_lost/crash -> same
+all-main 200501/0 7666+triggers ran_again_without_fault clean -> same
+all-main 200540/1 7666+skipped+triggers node_never_finished+outputs_differ+state_differs crash -> same
+all-main 200592/0 UNLABELLED ran_again_without_fault clean -> same
+all-main 200595/1 skipped+triggers node_never_finished+outputs_differ+state_differs crash -> same as far as printed (output cut at 1500 characters)
+all-main 200616/0 triggers ran_again_without_fault clean -> same
+all-main 200705/0 UNLABELLED state_differs crash/ack_lost -> no difference
+all-main 200736/1 7666+skipped outputs_differ crash/crash -> same
+all-main 200787/0 skipped outputs_differ crash -> same
+all-main 200797/1 skipped+triggers outputs_differ+state_differs crash -> same
+all-main 200804/0 UNLABELLED ran_again_without_fault clean -> same
+all-main 200841/2 skipped node_never_finished+outputs_differ ack_lost -> same
+all-main 200847/1 skipped+triggers outputs_differ crash -> same
+all-main 200858/0 skipped+triggers outputs_differ crash/ack_lost -> no difference
+all-main 200892/0 UNLABELLED ran_again_without_fault clean -> same
+all-main 200947/0 UNLABELLED ran_again_without_fault clean -> same
+all-main 200953/1 skipped outputs_differ ack_lost/crash -> same
+all-main 200967/1 7666+skipped node_never_finished+outputs_differ+state_differs crash -> same
+all-main 200969/0 UNLABELLED ran_again_without_fault clean -> same
+all-main 200985/0 skipped node_never_finished+outputs_differ+state_differs crash/crash -> not replayed, needs a wrapper
+all-main 200995/0 skipped outputs_differ+state_differs crash/ack_lost -> same
+all-main 200997/0 skipped+triggers node_never_finished+state_differs ack_lost -> same
+known_bugs-213 1/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 102/0 triggers ran_again_without_fault clean -> same
+known_bugs-213 118/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 13/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 147/0 triggers node_never_finished+outputs_differ+ran_again_without_fault+state_differs clean -> same as far as printed (output cut at 1500 characters)
+known_bugs-213 171/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 205/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 241/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 275/0 triggers outputs_differ+ran_again_without_fault clean -> same
+known_bugs-213 283/0 triggers unexpected_error clean -> same
+known_bugs-213 300/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 315/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 336/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 351/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 371/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 433/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 492/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 504/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 527/0 UNLABELLED unexpected_error clean -> same
+known_bugs-213 574/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 118/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 300/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 315/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 351/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 371/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 434/0 triggers ran_again_without_fault clean -> same
+known_bugs-214 491/0 triggers node_never_finished+outputs_differ+ran_again_without_fault+state_differs clean -> same
+known_bugs-214 492/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 504/0 UNLABELLED unexpected_error clean -> same
+known_bugs-214 508/0 triggers unexpected_error clean -> same
+known_bugs-214 566/0 triggers outputs_differ+ran_again_without_fault clean -> same
+known_bugs-rel 114/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 153/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 197/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 199/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 275/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 421/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 476/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 491/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 530/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 565/0 triggers node_never_finished+outputs_differ+state_differs clean -> same as far as printed (output cut at 1500 characters)
+known_bugs-rel 566/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 576/0 triggers node_never_finished+outputs_differ+state_differs clean -> same
+known_bugs-rel 6/0 triggers node_never_finished+outputs_differ+state_differs clean -> same as far as printed (output cut at 1500 characters)

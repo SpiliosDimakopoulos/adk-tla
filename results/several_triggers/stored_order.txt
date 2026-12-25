@@ -1,0 +1,5 @@
+adk 2.17.1, Windows, Python 3.12, 5 processes at once; DatabaseSessionService, is_resumable off, all questions answered together
+runs | branches | order in which the store got them | outcome
+4 | ask_a,plain (both at once) | plain then question | correct
+16 | ask_a,plain (both at once) | question then plain | answer lost
+10 | ask_a,slow_plain | question then plain | answer lost

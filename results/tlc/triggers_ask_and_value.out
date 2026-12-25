@@ -1,0 +1,273 @@
+Picked up _JAVA_OPTIONS: -Xmx512M
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+Running breadth-first search Model-Checking with fp 102 and seed 3715554945094103305 with 1 worker on 16 cores with 455MB heap and 64MB offheap memory [pid: 33984] (Windows 11 10.0 amd64, Oracle Corporation 22 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file .\spec\MC.tla
+Parsing file .\spec\AdkReplay.tla
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file ~\<local> (jar:file:/./tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module AdkReplay
+Semantic processing of module MC
+Linting of module AdkReplay
+Linting of module MC
+Starting... (2026-12-23 04:42:50)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-23 04:42:50.
+Error: Invariant EveryBranchUsed is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"run", "run">>
+/\ store = <<>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<>>
+
+State 2: <Return(1) line 113, col 3 to line 127, col 61 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"waiting", "run">>
+/\ store = <<[what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>]>>
+/\ finished = {}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<>>
+
+State 3: <Return(2) line 113, col 3 to line 127, col 61 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"waiting", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>}
+/\ buf = <<[input |-> <<"result of", 2>>, source |-> 2]>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<>>
+
+State 4: <StartUse line 149, col 3 to line 155, col 76 of module AdkReplay>
+/\ phase = "run"
+/\ cur = << [ run |-> <<"use", 1>>,
+     trigger |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ br = <<"waiting", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 1
+/\ order = <<>>
+
+State 5: <FinishUse line 160, col 3 to line 167, col 75 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"waiting", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 1
+/\ order = <<>>
+
+State 6: <EndTurn line 172, col 3 to line 174, col 88 of module AdkReplay>
+/\ phase = "asking"
+/\ cur = <<>>
+/\ br = <<"waiting", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 1
+/\ order = <<>>
+
+State 7: <Answer(1) line 177, col 3 to line 179, col 36 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"replay", "replay">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 8: <Replay(1) line 132, col 3 to line 143, col 71 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done", "replay">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>}
+/\ buf = <<[input |-> <<"answer to", 1>>, source |-> 1]>>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 9: <Replay(2) line 132, col 3 to line 143, col 71 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>}
+/\ buf = << [input |-> <<"answer to", 1>>, source |-> 1],
+   [input |-> <<"result of", 2>>, source |-> 2] >>
+/\ crashes = 0
+/\ started = 0
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 10: <StartUse line 149, col 3 to line 155, col 76 of module AdkReplay>
+/\ phase = "run"
+/\ cur = << [ run |-> <<"use", 1>>,
+     trigger |-> [input |-> <<"answer to", 1>>, source |-> 1] ] >>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>}
+/\ buf = <<[input |-> <<"result of", 2>>, source |-> 2]>>
+/\ crashes = 0
+/\ started = 1
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 11: <FinishUse line 160, col 3 to line 167, col 75 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>}
+/\ buf = <<[input |-> <<"result of", 2>>, source |-> 2]>>
+/\ crashes = 0
+/\ started = 1
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 12: <StartUse line 149, col 3 to line 155, col 76 of module AdkReplay>
+/\ phase = "run"
+/\ cur = << [ run |-> <<"use", 2>>,
+     trigger |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 2
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 13: <FinishUse line 160, col 3 to line 167, col 75 of module AdkReplay>
+/\ phase = "run"
+/\ cur = <<>>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 2>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>, <<"use", 2>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 2
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+State 14: <EndTurn line 172, col 3 to line 174, col 88 of module AdkReplay>
+/\ phase = "done"
+/\ cur = <<>>
+/\ br = <<"done", "done">>
+/\ store = << [what |-> "question", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 2>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 1>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ],
+   [what |-> "answer", run |-> <<"branch", 1>>, input |-> <<>>],
+   [what |-> "result", run |-> <<"branch", 1>>, input |-> <<>>],
+   [ what |-> "result",
+     run |-> <<"use", 2>>,
+     input |-> [input |-> <<"result of", 2>>, source |-> 2] ] >>
+/\ finished = {2}
+/\ reran = {}
+/\ passed = {<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>, <<"use", 2>>}
+/\ buf = <<>>
+/\ crashes = 0
+/\ started = 2
+/\ order = <<<<"branch", 1>>, <<"branch", 2>>, <<"use", 1>>>>
+
+42 states generated, 39 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 14.
+Finished in 01s at (2026-12-23 04:42:50)
+tlc exit code: 12

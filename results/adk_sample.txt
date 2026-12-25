@@ -1,0 +1,116 @@
+## 2.17.1
+full:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  event: root_agent@1/get_weather@1 | None | output sunny
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | The weather is sunny | output None
+  event:  | None | output None
+  event:  | None | output None
+  run ended without an error
+run:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  stopping inside get_weather
+stored:
+  stored:  | hi | output None | error None | waiting for []
+  stored:  | None | output None | error None | waiting for []
+  stored: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None | error None | waiting for []
+resume:
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+  stored: [('', 'hi'), ('', None), ('root_agent@1/get_weather@1', 'Getting weather... attempt 1')]
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | None | output None
+  event:  | None | output None
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+## main_b970fc970
+full:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  event: root_agent@1/get_weather@1 | None | output sunny
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | The weather is sunny | output None
+  event:  | None | output None
+  event:  | None | output None
+  run ended without an error
+run:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  stopping inside get_weather
+stored:
+  stored:  | hi | output None | error None | waiting for []
+  stored:  | None | output None | error None | waiting for []
+  stored: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None | error None | waiting for []
+resume:
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+  stored: [('', 'hi'), ('', None), ('root_agent@1/get_weather@1', 'Getting weather... attempt 1')]
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | None | output None
+  event:  | None | output None
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+## pr_7771
+full:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  event: root_agent@1/get_weather@1 | None | output sunny
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | The weather is sunny | output None
+  event:  | None | output None
+  event:  | None | output None
+  run ended without an error
+run:
+  event:  | None | output None
+  event: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None
+  stopping inside get_weather
+stored:
+  stored:  | hi | output None | error None | waiting for []
+  stored:  | None | output None | error None | waiting for []
+  stored: root_agent@1/get_weather@1 | Getting weather... attempt 1 | output None | error None | waiting for []
+resume:
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+  stored: [('', 'hi'), ('', None), ('root_agent@1/get_weather@1', 'Getting weather... attempt 1')]
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | None | output None
+  event:  | None | output None
+    raise DynamicNodeFailError(
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node root_agent failed
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+## 2.17.1, resumed a second and a third time after the failed resume
+resume 2:
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  stored: [('', 'hi'), ('', None), ('root_agent@1/get_weather@1', 'Getting weather... attempt 1'), ('', None), ('root_agent@1/report_weather@1', None), ('', None)]
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | None | output None
+  event:  | None | output None
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+resume 3:
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str
+  stored: [('', 'hi'), ('', None), ('root_agent@1/get_weather@1', 'Getting weather... attempt 1'), ('', None), ('root_agent@1/report_weather@1', None), ('', None), ('', None), ('root_agent@1/report_weather@1', None), ('', None)]
+  event:  | None | output None
+  event: root_agent@1/report_weather@1 | None | output None
+  event:  | None | output None
+pydantic_core._pydantic_core.ValidationError: 1 validation error for str

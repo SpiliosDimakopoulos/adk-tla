@@ -1,0 +1,110 @@
+== rel answers=last resumable=0 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   turn 2 sends ['ask_a']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== rel answers=last resumable=1 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   turn 2 sends ['ask_a']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== rel answers=one resumable=0 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_a']
+     use got {'answer': 'yes to ask_a'}
+   turn 2 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== rel answers=one resumable=1 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_a']
+     use got {'answer': 'yes to ask_a'}
+   turn 2 sends ['ask_b']
+     use got {'answer': 'yes to ask_a'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_a'}
+== rel answers=all resumable=0 branches=slow_plain,ask_a
+   turn 0 sends ['go']
+     use got slow_plain
+   turn 1 sends ['ask_a']
+     use got slow_plain
+   stored:
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@2 -> used slow_plain
+== rel answers=all resumable=1 branches=slow_plain,ask_a
+   turn 0 sends ['go']
+     use got slow_plain
+   turn 1 sends ['ask_a']
+     use got slow_plain
+   stored:
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@2 -> used slow_plain
+== main answers=last resumable=0 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   turn 2 sends ['ask_a']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== main answers=last resumable=1 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   turn 2 sends ['ask_a']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@1 -> used {'answer': 'yes to ask_b'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== main answers=one resumable=0 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_a']
+     use got {'answer': 'yes to ask_a'}
+   turn 2 sends ['ask_b']
+     use got {'answer': 'yes to ask_b'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_b'}
+== main answers=one resumable=1 branches=ask_a,ask_b
+   turn 0 sends ['go']
+   turn 1 sends ['ask_a']
+     use got {'answer': 'yes to ask_a'}
+   turn 2 sends ['ask_b']
+     use got {'answer': 'yes to ask_a'}
+   stored:
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@1 -> used {'answer': 'yes to ask_a'}
+     wf@1/use@2 -> used {'answer': 'yes to ask_a'}
+== main answers=all resumable=0 branches=slow_plain,ask_a
+   turn 0 sends ['go']
+     use got slow_plain
+   turn 1 sends ['ask_a']
+     use got slow_plain
+   stored:
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@2 -> used slow_plain
+== main answers=all resumable=1 branches=slow_plain,ask_a
+   turn 0 sends ['go']
+     use got slow_plain
+   turn 1 sends ['ask_a']
+     use got slow_plain
+   stored:
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@1 -> used slow_plain
+     wf@1/use@2 -> used slow_plain

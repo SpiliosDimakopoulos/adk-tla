@@ -1,0 +1,1 @@
+6748 cases, 1000 graphs, 0 with a finding, slowest 3.7 s

@@ -1,0 +1,45 @@
+## 2.17.1
+died, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error
+finished, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error
+## main_b970fc970
+died, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error
+finished, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error
+## pr_7771
+died, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error
+finished, then resume:
+  ran: charge
+  stored:  | hi | output None
+  stored:  | None | output None
+  stored: wf@1/charge@1 | charging... | output None
+  ran: confirm(None)
+  run ended without an error

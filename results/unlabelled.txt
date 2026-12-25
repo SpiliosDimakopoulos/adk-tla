@@ -1,0 +1,84 @@
+== 2.17.1 state
+- process 1
+n1 finished
+killed at the state event
+- process 2
+after sees k = None
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/n1@1 msg out=None err=None 
+     out=None err=None 
+   wf@1/after@1  out=ok err=None 
+     out=None err=None 
+     out=None err=None 
+== 2.17.1 retry
+- process 1
+flaky runs, attempt 1
+flaky runs, attempt 2
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1 msg out=None err=None 
+     out=None err=None 
+- process 2
+flaky runs, attempt 1
+flaky runs, attempt 2
+after sees k = None
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1 msg out=None err=None 
+     out=None err=None 
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1  out=x err=None 
+     out=None err=None 
+   wf@1/after@1  out=ok err=None 
+     out=None err=None 
+     out=None err=None 
+== main-b970fc970 state
+- process 1
+n1 finished
+killed at the state event
+- process 2
+after sees k = None
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/n1@1 msg out=None err=None 
+     out=None err=None 
+   wf@1/after@1  out=ok err=None 
+     out=None err=None 
+     out=None err=None 
+== main-b970fc970 retry
+- process 1
+flaky runs, attempt 1
+flaky runs, attempt 2
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1 msg out=None err=None 
+     out=None err=None 
+- process 2
+flaky runs, attempt 1
+flaky runs, attempt 2
+after sees k = None
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1 msg out=None err=None 
+     out=None err=None 
+    msg out=None err=None 
+     out=None err=None 
+   wf@1/flaky@1  out=None err=ValueError 
+     out=None err=None 
+   wf@1/ask@1  out=x err=None 
+     out=None err=None 
+   wf@1/after@1  out=ok err=None 
+     out=None err=None 
+     out=None err=None 

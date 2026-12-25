@@ -1,0 +1,17 @@
+fix_both: No error has been found 
+fix_both_not_resumable: No error has been found 
+fix_both_silent: No error has been found 
+fix_source_only: Invariant NoDivergence is violated 
+i7666: Invariant FinishedNotRerun is violated 
+i7666_pr7771: No error has been found 
+skipped_always_rerun: Invariant FinishedNotRerun is violated 
+skipped_marker_on_every_run: No error has been found 
+skipped_message_then_crash: Invariant InputIsTheResult is violated 
+skipped_pr7771: Invariant InputIsTheResult is violated 
+triggers_ask_and_value: Invariant EveryBranchUsed is violated 
+triggers_silent_and_two_values_crash: Invariant EveryBranchUsed is violated 
+triggers_silent_branch_crash: Invariant EveryBranchUsed is violated 
+triggers_silent_branch_marker: Invariant EveryBranchUsed is violated 
+triggers_two_asks: Invariant EveryBranchUsed is violated 
+triggers_two_asks_not_resumable: Invariant EveryBranchUsed is violated 
+triggers_two_values_crash: No error has been found 

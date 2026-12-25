@@ -1,0 +1,9 @@
+sqlite: 33 faults, 0 findings
+     9 after | not stored | OperationalError | ok
+     2 after | stored | OperationalError | StaleSessionError
+    10 before | not stored | OperationalError | ok
+     1 before | stored | OperationalError | StaleSessionError
+    10 cancel | not stored | CancelledError | ok
+     1 cancel | stored | CancelledError | StaleSessionError
+sqlite: equal timestamps: reloaded in another order 0 of 60; stale writer accepted 20 of 20
+sqlite: ADK's own timestamps, 60 appends: 0 ties, 0 neighbours reloaded in the wrong order

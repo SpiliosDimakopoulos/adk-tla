@@ -1,0 +1,55 @@
+diff --git a/tests/unittests/workflow/test_workflow_failures.py b/tests/unittests/workflow/test_workflow_failures.py
+index 5ffa9ccf5..5540f0d6e 100644
+--- a/tests/unittests/workflow/test_workflow_failures.py
++++ b/tests/unittests/workflow/test_workflow_failures.py
+@@ -1667,6 +1667,50 @@ async def test_failed_node_reruns_on_resume(request: pytest.FixtureRequest):
+   assert upstream_runs == 1
+ 
+ 
++@pytest.mark.asyncio
++async def test_node_stopped_after_message_reruns_on_resume(
++    request: pytest.FixtureRequest,
++):
++  """A node stopped between its message and its output is rerun on resume."""
++  message_sent = asyncio.Event()
++  downstream_inputs = []
++
++  @node()
++  async def charge_node(ctx: Context):
++    yield Event(message='charging')
++    if not message_sent.is_set():
++      message_sent.set()
++      await asyncio.Event().wait()
++    yield 'receipt'
++
++  @node()
++  async def downstream_node(ctx: Context, node_input: Any):
++    downstream_inputs.append(node_input)
++    return 'downstream output'
++
++  wf = Workflow(
++      name='test_resume_after_stop',
++      edges=[
++          (START, charge_node),
++          (charge_node, downstream_node),
++      ],
++  )
++  runner = _resumable_runner(wf, request)
++
++  run = asyncio.create_task(
++      runner.run_async(testing_utils.get_user_content('start'))
++  )
++  await message_sent.wait()
++  run.cancel()
++  with pytest.raises(asyncio.CancelledError):
++    await run
++  invocation_id = runner.session.events[0].invocation_id
++
++  await runner.run_async(invocation_id=invocation_id)
++
++  assert downstream_inputs == ['receipt']
++
++
+ @pytest.mark.asyncio
+ async def test_completed_node_fast_forwarded_on_resume(
+     request: pytest.FixtureRequest,
