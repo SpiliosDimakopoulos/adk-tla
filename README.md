@@ -33,8 +33,9 @@ node declares a `str` input, so the resume fails with a `ValidationError`, and s
 On resume, ADK takes a node that stored events but no output as finished with `None` ([code][intercept]).
 A node that really returned `None` leaves the same events behind, so the check cannot tell the two apart and
 removing it would run finished nodes again. The store needs one more fact: that the node finished. PR
-[#7771][7771] adds such a marker for nodes that left no event at all, and names the others as a follow-up. I
-[tried that follow-up](docs/trial_fix.md): it fixes this case, but 12 of ADK's workflow tests fail with it.
+[#7771][7771] adds such a marker for nodes that left no event at all. I
+[tried it for function nodes that sent something too](docs/trial_fix.md): it fixes this case, but 12 of ADK's
+workflow tests fail with it.
 [docs/unit_test.patch](docs/unit_test.patch) adds a test for this case to ADK's own suite.
 
 ## 2. A node with several triggers loses the user's answer
@@ -55,8 +56,8 @@ ADK numbers the runs of a node in the order its triggers arrive ([code][start]).
 in another order, and then a stored run is matched to the wrong trigger. A fix would have to store which trigger
 started each run. In the model that alone is not enough, because replayed runs can then block each other.
 
-Issue [#8358][8358] and PR [#8369][8369] are about replay in graphs with loops and may have the same cause. I
-have not compared them with this case, so I do not claim that it is new.
+Issue [#8358][8358] and PR [#8369][8369] are about another replay problem, a timeout in graphs with loops. With
+that PR applied to main, the script above still prints the same.
 
 ## More
 

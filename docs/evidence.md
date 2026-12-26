@@ -86,8 +86,9 @@ What the guides say:
 - The workflow guide also says that a node runs once all its predecessors have completed. That does not describe
   a node with several triggers; the sample `workflows/multi_triggers` does.
 
-[#8358][8358] and PR [#8369][8369] are about replay in graphs with loops and may have the same cause. I have not
-compared them with this case.
+[#8358][8358] and PR [#8369][8369] are about another replay problem, a timeout in graphs with loops. With that
+PR (`9d65a6d27`) applied to `229e79b64`, the script of #8358 finishes and both short scripts of the README print
+what they print without it.
 
 ## Limits
 
